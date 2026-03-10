@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Pill bottle -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M25,25 L25,55 L45,55 L45,25 Z" />
+
+    <!-- Bottle cap -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M25,20 L45,20 L45,25 L25,25 Z" />
+
+    <!-- Pills -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M50,35 A5,5 0 1,1 50,45 A5,5 0 1,1 50,35 Z" />
+
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M50,48 A3,3 0 1,1 50,54 A3,3 0 1,1 50,48 Z" />
+
+</vector>

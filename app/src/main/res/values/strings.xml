@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Fluffly</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string name="back">Back</string>
+    <string name="add_record">Add Record</string>
+    <string name="vaccination_icon">Vaccination Icon</string>
+
+    <!-- Tab Titles -->
+    <string name="tab_vaccination">Vaccination</string>
+    <string name="tab_medication">Medication</string>
+    <string name="tab_weight_growth">Weight &amp; Growth</string>
+    <string name="tab_vet_visit">Vet Visit</string>
+    <string name="tab_allergies">Allergies &amp; Precautions</string>
+    <string name="tab_symptom">Symptom Journal</string>
+
+    <!-- Vaccination strings -->
+    <string name="close">Close</string>
+    <string name="calendar_icon">Calendar Icon</string>
+    <string name="clinic_icon">Clinic Icon</string>
+    <string name="certificate">Certificate</string>
+    <string name="certificate_preview">Certificate Preview</string>
+    <string name="camera_icon">Camera Icon</string>
+    <string name="menu">Menu</string>
+</resources>

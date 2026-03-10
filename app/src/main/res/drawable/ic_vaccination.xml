@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Syringe body -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M25,30 L25,50 L35,50 L35,30 Z" />
+
+    <!-- Syringe plunger -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M28,25 L32,25 L32,30 L28,30 Z" />
+
+    <!-- Syringe needle -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M28,50 L32,50 L32,58 L30,60 L28,58 Z" />
+
+    <!-- Medicine bottle -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M45,35 L45,52 L58,52 L58,35 Z" />
+
+    <!-- Bottle cap -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M47,32 L56,32 L56,36 L47,36 Z" />
+
+    <!-- Bottle label -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,40 L55,40 L55,48 L48,48 Z" />
+
+</vector>

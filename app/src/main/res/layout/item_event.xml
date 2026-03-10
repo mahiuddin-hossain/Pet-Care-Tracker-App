@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="10dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp"
+    >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Event Icon -->
+        <ImageView
+            android:id="@+id/ivEventIcon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_event"
+            android:background="@drawable/bg_icon_circle"
+            android:padding="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Event Title -->
+        <TextView
+            android:id="@+id/tvEventTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:text="Vet Appointment"
+            android:textColor="#212121"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintEnd_toStartOf="@id/cbEventComplete"
+            app:layout_constraintStart_toEndOf="@id/ivEventIcon"
+            app:layout_constraintTop_toTopOf="@id/ivEventIcon" />
+
+        <!-- Event Details/Description -->
+        <TextView
+            android:id="@+id/tvEventDetails"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="12dp"
+            android:text="Annual checkup and vaccination"
+            android:textColor="#757575"
+            android:textSize="14sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintEnd_toStartOf="@id/cbEventComplete"
+            app:layout_constraintStart_toEndOf="@id/ivEventIcon"
+            app:layout_constraintTop_toBottomOf="@id/tvEventTitle" />
+
+        <!-- Event Date and Time -->
+        <TextView
+            android:id="@+id/tvEventDateTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="12dp"
+            android:text="Today at 10:00 AM"
+            android:textColor="#9E9E9E"
+            android:textSize="12sp"
+            android:drawableStart="@drawable/ic_time"
+            android:drawablePadding="4dp"
+            app:layout_constraintEnd_toStartOf="@id/cbEventComplete"
+            app:layout_constraintStart_toEndOf="@id/ivEventIcon"
+            app:layout_constraintTop_toBottomOf="@id/tvEventDetails" />
+
+        <!-- Checkbox for completion -->
+        <CheckBox
+            android:id="@+id/cbEventComplete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="#4DD4AC"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

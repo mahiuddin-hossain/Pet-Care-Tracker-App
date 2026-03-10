@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_teal">#00D9B5</color>
+    <color name="notification_teal">#BCFFF0</color>
+    <color name="background_gray">#F5F5F5</color>
+    <color name="text_gray">#666666</color>
+    <color name="add_pet_background">#5BE7D0</color>
+
+    <!-- Card background colors -->
+    <color name="health_bg">#E0F7F4</color>
+    <color name="routine_bg">#E3F2FD</color>
+    <color name="expenses_bg">#F3E5F5</color>
+    <color name="emergency_bg">#FFEBEE</color>
+
+    <!-- Icon colors -->
+    <color name="health_icon">#00D9B5</color>
+    <color name="routine_icon">#42A5F5</color>
+    <color name="expenses_icon">#AB47BC</color>
+    <color name="emergency_icon">#EF5350</color>
+
+
+
+    <!-- Primary Colors -->
+    <color name="primary_cyan">#00BCD4</color>
+    <color name="primary_cyan_dark">#0097A7</color>
+
+    <!-- Health Category (Red) -->
+    <color name="health_red">#D32F2F</color>
+    <color name="health_red_light">#FFEBEE</color>
+
+    <!-- Routine Category (Green) -->
+    <color name="routine_green">#388E3C</color>
+    <color name="routine_green_light">#E8F5E9</color>
+
+    <!-- Expense Category (Blue) -->
+    <color name="expense_blue">#1976D2</color>
+    <color name="expense_blue_light">#E3F2FD</color>
+
+    <!-- Special Category (Yellow) -->
+    <color name="special_yellow">#F57C00</color>
+    <color name="special_yellow_light">#FFF3E0</color>
+
+    <!-- Gray Shades -->
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#E0E0E0</color>
+    <color name="gray_dark">#757575</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+</resources>

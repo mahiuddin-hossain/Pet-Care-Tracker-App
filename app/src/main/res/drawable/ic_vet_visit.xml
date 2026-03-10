@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Medical cross -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M35,25 L45,25 L45,55 L35,55 Z" />
+
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M25,35 L55,35 L55,45 L25,45 Z" />
+
+    <!-- Stethoscope circle -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M52,50 A5,5 0 1,1 52,60 A5,5 0 1,1 52,50 Z"
+        android:strokeColor="#4DD4AC"
+        android:strokeWidth="2" />
+
+</vector>

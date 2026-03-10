@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Journal book -->
+    <path
+        android:fillColor="#4DD4AC"
+        android:pathData="M25,20 L55,20 L55,60 L25,60 Z" />
+
+    <!-- Book pages lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30 L50,30 L50,32 L30,32 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,36 L50,36 L50,38 L30,38 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,42 L50,42 L50,44 L30,44 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,48 L45,48 L45,50 L30,50 Z" />
+
+</vector>

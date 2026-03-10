@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Circle Background -->
+    <path
+        android:fillColor="#00D9B5"
+        android:pathData="M60,10 A50,50 0,1,1 60,110 A50,50 0,1,1 60,10 Z" />
+
+    <!-- Paw Print -->
+    <group
+        android:translateX="60"
+        android:translateY="60">
+
+        <!-- Main Pad -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,5 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" />
+
+        <!-- Top Left Toe -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M-15,-10 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+        <!-- Top Middle Toe -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,-15 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+        <!-- Top Right Toe -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M15,-10 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+        <!-- Bottom Toe -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,20 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    </group>
+</vector>
